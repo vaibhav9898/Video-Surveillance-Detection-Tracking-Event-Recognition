@@ -1,5 +1,6 @@
-# Video Surveillance Pipeline (Detection, Tracking, Event Recognition)
+CCTV survillence output: https://drive.google.com/drive/folders/1ioQ3s4n8bD5ahxk-upfq_M66r2zwiRYI?usp=sharing
 
+# Video Surveillance Pipeline (Detection, Tracking, Event Recognition)
 This repository implements a modular computer-vision pipeline for surveillance analytics with:
 
 1. Person detection
